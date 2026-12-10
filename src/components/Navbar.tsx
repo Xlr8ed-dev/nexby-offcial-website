@@ -119,9 +119,8 @@ const Navbar = () => {
     <header>
       {/* NAVBAR */}
       <motion.nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled ? "bg-white/95 backdrop-blur shadow-sm" : "bg-white"
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "bg-white/95 backdrop-blur shadow-sm" : "bg-white"
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           {/* LOGO */}
@@ -251,9 +250,9 @@ const Navbar = () => {
               </AnimatePresence>
             </div>
             {/* STATIC LINKS */}
-            <Link to="/careers" className="nav-link hover:text-blue-600">
+            {/* <Link to="/careers" className="nav-link hover:text-blue-600">
               Careers
-            </Link>
+            </Link> */}
             <Link to="/partnerships" className="nav-link hover:text-blue-600">
               Partnerships
             </Link>
@@ -326,9 +325,8 @@ const Navbar = () => {
                   <span>Products</span>
                   <ChevronDown
                     size={18}
-                    className={`transition-transform ${
-                      openMobileProducts ? "rotate-180" : ""
-                    }`}
+                    className={`transition-transform ${openMobileProducts ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
@@ -363,9 +361,8 @@ const Navbar = () => {
                   <span>Solutions</span>
                   <ChevronDown
                     size={18}
-                    className={`transition-transform ${
-                      openMobileSolutions ? "rotate-180" : ""
-                    }`}
+                    className={`transition-transform ${openMobileSolutions ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
@@ -432,13 +429,13 @@ const Navbar = () => {
                 </AnimatePresence>
               </div>
               {/* STATIC LINKS */}
-              <Link
+              {/* <Link
                 to="/careers"
                 className="block font-medium"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 Careers
-              </Link>
+              </Link> */}
               <Link
                 to="/partnerships"
                 className="block font-medium"
