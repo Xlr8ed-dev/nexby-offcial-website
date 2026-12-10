@@ -125,127 +125,127 @@ function App() {
               <Suspense fallback={<PageLoader />}>
                 <Routes>
                   <Route path="/contact-us" element={<ContactPage />} />
-              <Route path="/thank-you" element={<ThankYou />} />
+                  <Route path="/thank-you" element={<ThankYou />} />
 
-              {/* Solutions */}
-              <Route path="/solutions/sales" element={<SalesSolutionsPage />} />
-              <Route
-                path="/solutions/recruitment"
-                element={<HRSolutionsPage />}
-              />
-              <Route
-                path="/solutions/operations"
-                element={<OperationsSolutionsPage />}
-              />
-              <Route
-                path="/solutions/exhibitions"
-                element={<ExhibitionsPage />}
-              />
-              <Route
-                path="/solutions/university-exam-portal"
-                element={<UniversityExamPage />}
-              />
-              <Route
-                path="/solutions/university-exam-portal/thank-you"
-                element={<ExamPilotThankYouPage />}
-              />
+                  {/* Solutions */}
+                  <Route path="/solutions/sales" element={<SalesSolutionsPage />} />
+                  <Route
+                    path="/solutions/recruitment"
+                    element={<HRSolutionsPage />}
+                  />
+                  <Route
+                    path="/solutions/operations"
+                    element={<OperationsSolutionsPage />}
+                  />
+                  <Route
+                    path="/solutions/exhibitions"
+                    element={<ExhibitionsPage />}
+                  />
+                  <Route
+                    path="/solutions/university-exam-portal"
+                    element={<UniversityExamPage />}
+                  />
+                  <Route
+                    path="/solutions/university-exam-portal/thank-you"
+                    element={<ExamPilotThankYouPage />}
+                  />
 
-              {/* Government */}
-              <Route
-                path="/solutions/government/ai-call-assistant"
-                element={<GovernmentAICallAssistantPage />}
-              />
-              <Route
-                path="/solutions/government/tender-query-automation"
-                element={<TenderQueryAutomationPage />}
-              />
-              <Route
-                path="/solutions/government/citizen-ai-interface"
-                element={<CitizenAIInterfacePage />}
-              />
-              <Route
-                path="/solutions/government/thank-you"
-                element={<GovernmentThankYouPage />}
-              />
+                  {/* Government */}
+                  <Route
+                    path="/solutions/government/ai-call-assistant"
+                    element={<GovernmentAICallAssistantPage />}
+                  />
+                  <Route
+                    path="/solutions/government/tender-query-automation"
+                    element={<TenderQueryAutomationPage />}
+                  />
+                  <Route
+                    path="/solutions/government/citizen-ai-interface"
+                    element={<CitizenAIInterfacePage />}
+                  />
+                  <Route
+                    path="/solutions/government/thank-you"
+                    element={<GovernmentThankYouPage />}
+                  />
 
-              {/* Industry */}
-              <Route
-                path="/solutions/industry/real-estate"
-                element={<RealEstatePage />}
-              />
-              <Route
-                path="/solutions/industry/real-estate/thank-you"
-                element={<RealEstateThankYouPage />}
-              />
-              <Route
-                path="/solutions/industry/manufacturing"
-                element={<ManufacturingPage />}
-              />
-              <Route
-                path="/solutions/industry/manufacturing/thank-you"
-                element={<ManufacturingThankYouPage />}
-              />
-              <Route
-                path="/solutions/industry/pharma"
-                element={<PharmaPage />}
-              />
-              <Route
-                path="/solutions/industry/pharma/thank-you"
-                element={<PharmaThankYouPage />}
-              />
+                  {/* Industry */}
+                  <Route
+                    path="/solutions/industry/real-estate"
+                    element={<RealEstatePage />}
+                  />
+                  <Route
+                    path="/solutions/industry/real-estate/thank-you"
+                    element={<RealEstateThankYouPage />}
+                  />
+                  <Route
+                    path="/solutions/industry/manufacturing"
+                    element={<ManufacturingPage />}
+                  />
+                  <Route
+                    path="/solutions/industry/manufacturing/thank-you"
+                    element={<ManufacturingThankYouPage />}
+                  />
+                  <Route
+                    path="/solutions/industry/pharma"
+                    element={<PharmaPage />}
+                  />
+                  <Route
+                    path="/solutions/industry/pharma/thank-you"
+                    element={<PharmaThankYouPage />}
+                  />
 
-              {/* Products */}
-              <Route
-                path="/products/expo-insight"
-                element={<ExpoInsightPage />}
-              />
-              <Route
-                path="/products/expo-insight/thank-you"
-                element={<ExpoThankYouPage />}
-              />
-              <Route
-                path="/products/ai-recruiter"
-                element={<AIRecruiterPage />}
-              />
-              <Route
-                path="/products/ai-recruiter/thank-you"
-                element={<AIRecruiterThankYouPage />}
-              />
-              <Route
-                path="/products/ai-telecaller"
-                element={<AITeleCallerPage />}
-              />
-              <Route
-                path="/products/ai-telecaller/thank-you"
-                element={<AITeleCallerThankYouPage />}
-              />
-              <Route path="/products/salesx" element={<SalesXPage />} />
-              <Route
-                path="/products/salesx/thank-you"
-                element={<SalesXThankYouPage />}
-              />
-              <Route
-                path="/products/call-analyser"
-                element={<CallAnalyserPage />}
-              />
-              <Route
-                path="/products/call-analyser/thank-you"
-                element={<CallAnalyserThankYouPage />}
-              />
-              <Route
-                path="/products/support-assist"
-                element={<SupportAssistPage />}
-              />
-              <Route
-                path="/products/support-assist/thank-you"
-                element={<SupportAssistThankYouPage />}
-              />
+                  {/* Products */}
+                  <Route
+                    path="/products/expo-insight"
+                    element={<ExpoInsightPage />}
+                  />
+                  <Route
+                    path="/products/expo-insight/thank-you"
+                    element={<ExpoThankYouPage />}
+                  />
+                  <Route
+                    path="/products/ai-recruiter"
+                    element={<AIRecruiterPage />}
+                  />
+                  <Route
+                    path="/products/ai-recruiter/thank-you"
+                    element={<AIRecruiterThankYouPage />}
+                  />
+                  <Route
+                    path="/products/ai-telecaller"
+                    element={<AITeleCallerPage />}
+                  />
+                  <Route
+                    path="/products/ai-telecaller/thank-you"
+                    element={<AITeleCallerThankYouPage />}
+                  />
+                  <Route path="/products/salesx" element={<SalesXPage />} />
+                  <Route
+                    path="/products/salesx/thank-you"
+                    element={<SalesXThankYouPage />}
+                  />
+                  <Route
+                    path="/products/call-analyser"
+                    element={<CallAnalyserPage />}
+                  />
+                  <Route
+                    path="/products/call-analyser/thank-you"
+                    element={<CallAnalyserThankYouPage />}
+                  />
+                  <Route
+                    path="/products/support-assist"
+                    element={<SupportAssistPage />}
+                  />
+                  <Route
+                    path="/products/support-assist/thank-you"
+                    element={<SupportAssistThankYouPage />}
+                  />
 
-              {/* Static */}
-              <Route path="/careers" element={<CareersPage />} />
-              <Route path="/about-us" element={<AboutUsPage />} />
-              <Route path="/partnerships" element={<PartnershipsPage />} />
-              <Route path="/partnerships/thank-you" element={<ThankYouPage />} />
+                  {/* Static */}
+                  {/* <Route path="/careers" element={<CareersPage />} /> */}
+                  <Route path="/about-us" element={<AboutUsPage />} />
+                  <Route path="/partnerships" element={<PartnershipsPage />} />
+                  <Route path="/partnerships/thank-you" element={<ThankYouPage />} />
 
                   {/* 404 — catch-all */}
                   <Route path="*" element={<NotFoundPage />} />
